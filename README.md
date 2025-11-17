@@ -33,6 +33,30 @@ System is separated into 3 parts.
 - The service folder contains the operations and behaviors that handle the business logic.
 - The util folder contains reusable helper functions that support the business logic.
 
+```
+Backend-Point-of-Sale-System/
+├── src/
+│   ├── models/
+│   │   ├── ledger.ts
+│   │   ├── transactions.ts
+│   │   └── summary.ts
+│   ├── services/
+│   │   ├── transactionManager.ts
+│   │   └── summary.ts
+│   ├── utils/
+│   │   └── date.ts
+|   |   └── rounding.ts
+│   └── tests/
+│       ├── transactionManager.test.ts
+│       └── summary.test.ts
+|       └── date.test.ts
+|       └── rounding.test.ts
+├── .gitignore
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
 ## TDD Approach
 
 I separated the core services into their own files, each with a corresponding Jest test. I then organized the tests for each file by the methods I would have to create. So for each method, I first wrote tests based on the specification—such as cash-rounding rules, state-machine transitions, ledger posting, and daily summary calculations. After covering the core rules and functionality, I then added edge-case tests and example scenarios to ensure correctness and maximize coverage.
