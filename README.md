@@ -27,7 +27,9 @@ Built a small backend domain module for a POS system that,
 4. Produces ledger entries and a simple daily summary that reconciles rounding
    gains/losses
 
-System is separated into 3 parts.
+The system is designed to create a clear separation of features regarding: daily summaries, transaction managing, rounding, ledgers, testing, and formatting. The approach keeps the codebase easy to maintain, test, and extend.
+
+The System is separated into 3 parts.
 
 - The models folder purely contains data structures only. Helping define the shape of core objects.
 - The service folder contains the operations and behaviors that handle the business logic.
